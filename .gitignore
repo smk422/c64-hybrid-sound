@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.prg
+*.dbg
+*.map
+*.lst
+
+# Build directory
+build/
+
+# Backup files
+*.backup_*
+*.bak
+*__
+*_not_working
+*_working
+*_mess
+
+# Temporary files
+tmp.txt
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VICE emulator files
+vicerc
+*.vicerc
