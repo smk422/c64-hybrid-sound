@@ -239,4 +239,4 @@ const uint16_t note_freq[] = {
 
 ## Acknowledgments
 
-Built with assistance from GitHub Copilot and extensive testing on VICE emulator.
+This project was developed through collaborative sessions with GitHub Copilot (Claude Sonnet 4.5), which contributed significantly to the IRQ handler design, C/Assembly integration patterns, debugging workflows, and documentation. Extensive testing performed on VICE emulator (x64sc).
